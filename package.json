@@ -13,7 +13,7 @@
     "@types/node": "^20.12.12",
     "aws-sdk": "^2.1623.0",
     "typescript": "^5.4.5",
-    "uuid": "^9.0.1"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@types/uuid": "^9.0.8"
